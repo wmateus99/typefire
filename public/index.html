@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typefire</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Typefire</h1>
+      <p class="subtitle">Jogo de digitação com progressão em tempo real.</p>
+
+      <section class="card">
+        <h2>Dados temporários do jogador</h2>
+        <div class="form-grid">
+          <label>
+            Nome completo
+            <input id="fullName" type="text" placeholder="Ex.: Ana Souza Lima" />
+          </label>
+          <label>
+            Código / ID
+            <input id="code" type="text" placeholder="Ex.: 001234" />
+          </label>
+        </div>
+        <button id="startBtn">Iniciar jogo</button>
+      </section>
+
+      <section class="card hidden" id="gameCard">
+        <div class="stats">
+          <div><strong>Estágio:</strong> <span id="stage">Fácil</span></div>
+          <div><strong>Pontos:</strong> <span id="points">0</span></div>
+          <div><strong>Tempo:</strong> <span id="time">0</span>s</div>
+        </div>
+
+        <p class="prompt" id="promptText">...</p>
+        <input id="typingInput" type="text" autocomplete="off" placeholder="Digite a frase acima" />
+
+        <div class="actions">
+          <button id="desistBtn" class="secondary">Desistir</button>
+          <button id="saveBtn" disabled>Salvar pontuação</button>
+        </div>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="card rankings">
+        <h2>Top 3 Recordes</h2>
+        <ol id="top3List"></ol>
+
+        <h2>Ranking Geral</h2>
+        <ol id="generalList"></ol>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
