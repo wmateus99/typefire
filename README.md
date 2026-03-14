@@ -21,7 +21,7 @@ Jogo de digitação com 3 estágios (Fácil, Médio e Difícil), progressão em 
 ## Como executar
 
 ```bash
-python3 server.py
+node server.js
 ```
 
 Depois abra:
